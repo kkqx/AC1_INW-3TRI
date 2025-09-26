@@ -1,0 +1,67 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.header{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding-top: 10px;
+    padding-bottom: 20px;
+    background-color: white;
+}
+
+body{
+    background-color: rgb(59, 59, 59);
+}
+
+.btn-inicio{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+#start{
+    background-color: chartreuse;
+}
+
+
+#tela{
+    display: flex;
+    justify-content: center;
+    gap: 367px;
+    padding-top: 10px;
+    width: 100%;
+    height: 100%;
+}
+
+.jogador1, .jogador2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}                                    
+h2{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    font-size: 35px;
+    color: white;
+}
+
+p{
+    font-size: 23px;
+    padding-bottom: 20px;
+    color: white;
+}
+
+button{
+    color: rgb(0, 0, 0);
+    border-color: black;
+    border-radius: 20px;
+    width: 200px;
+    height: 50px;
+}
+
